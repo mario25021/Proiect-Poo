@@ -214,6 +214,72 @@ public class Main {
           for (Object delfin : delfini) {
                 System.out.println(delfin);
           }
+// TEMA 41 - ANIMAL SALBATIC, TIGRU SI LEU
 
+        AnimalSalbatic a1 = new AnimalSalbatic("Lup", 5, 45, "Padure", "Europa", "Carnivor", true, 7);
+        AnimalSalbatic a2 = new AnimalSalbatic("Urs", 8, 250, "Padure", "Europa", "Omnivor", true, 8);
+        AnimalSalbatic a3 = new AnimalSalbatic("Vulpe", 4, 8, "Padure", "Europa", "Omnivor", false, 3);
+        AnimalSalbatic a4 = new AnimalSalbatic("Elefant", 12, 4000, "Savana", "Africa", "Erbivor", true, 5);
+        AnimalSalbatic a5 = new AnimalSalbatic("Hiena", 6, 70, "Savana", "Africa", "Carnivor", false, 6);
+        AnimalSalbatic a6 = new AnimalSalbatic("Zebra", 7, 350, "Savana", "Africa", "Erbivor", false, 4);
+        AnimalSalbatic a7 = new AnimalSalbatic("Pantera", 5, 90, "Jungla", "Asia", "Carnivor", true, 8);
+        AnimalSalbatic a8 = new AnimalSalbatic("Maimuta", 3, 25, "Jungla", "Asia", "Omnivor", false, 3);
+        AnimalSalbatic a9 = new AnimalSalbatic("Rinocer", 10, 1800, "Savana", "Africa", "Erbivor", true, 7);
+        AnimalSalbatic a10 = new AnimalSalbatic("Cerb", 6, 150, "Padure", "Europa", "Erbivor", false, 2);
+
+        Object[] animaleSalbatice = {
+                a1, a2, a3, a4, a5,
+                a6, a7, a8, a9, a10
+        };
+
+        System.out.println("\n ANIMALE SALBATICE ");
+
+        for (Object animalSalbatic : animaleSalbatice) {
+            System.out.println(animalSalbatic);
+        }
+
+        Tigru t1 = new Tigru("Sheru", 6, 220, "Jungla", "Asia", "Carnivor", true, 9, "Bengalez", "Dungi negre", 65, 220, true);
+        Tigru t2 = new Tigru("Raja", 5, 210, "Jungla", "Asia", "Carnivor", true, 9, "Siberian", "Dungi late", 60, 230, true);
+        Tigru t3 = new Tigru("Khan", 7, 250, "Padure", "Asia", "Carnivor", true, 10, "Bengalez", "Dungi dese", 62, 225, true);
+        Tigru t4 = new Tigru("Simba", 4, 190, "Jungla", "Asia", "Carnivor", false, 8, "Malayan", "Dungi fine", 58, 180, true);
+        Tigru t5 = new Tigru("Thor", 8, 260, "Padure", "Asia", "Carnivor", true, 10, "Siberian", "Dungi negre", 67, 240, true);
+        Tigru t6 = new Tigru("Max", 5, 215, "Jungla", "Asia", "Carnivor", true, 9, "Indochinez", "Dungi rare", 61, 210, true);
+        Tigru t7 = new Tigru("Leo", 6, 225, "Padure", "Asia", "Carnivor", true, 9, "Bengalez", "Dungi fine", 63, 218, true);
+        Tigru t8 = new Tigru("Rocky", 4, 200, "Jungla", "Asia", "Carnivor", false, 8, "Malayan", "Dungi negre", 59, 195, true);
+        Tigru t9 = new Tigru("Hunter", 7, 245, "Padure", "Asia", "Carnivor", true, 10, "Siberian", "Dungi dese", 66, 235, true);
+        Tigru t10 = new Tigru("Blaze", 5, 205, "Jungla", "Asia", "Carnivor", true, 8, "Bengalez", "Dungi late", 60, 205, true);
+
+        Object[] tigri = {
+                t1, t2, t3, t4, t5,
+                t6, t7, t8, t9, t10
+        };
+
+        System.out.println("\n TIGRI ");
+
+        for (Object tigru : tigri) {
+            System.out.println(tigru);
+        }
+
+        Leu l1 = new Leu("Simba", 6, 190, "Savana", "Africa", "Carnivor", true, 8, "African", "Bogata", true, 190, 120);
+        Leu l2 = new Leu("Mufasa", 9, 220, "Savana", "Africa", "Carnivor", true, 9, "African", "Foarte bogata", true, 220, 150);
+        Leu l3 = new Leu("Scar", 8, 200, "Savana", "Africa", "Carnivor", false, 8, "African", "Inchisa", true, 200, 130);
+        Leu l4 = new Leu("Alex", 5, 180, "Savana", "Africa", "Carnivor", true, 7, "African", "Scurta", true, 180, 110);
+        Leu l5 = new Leu("Cezar", 7, 205, "Savana", "Africa", "Carnivor", true, 9, "Asiatic", "Bogata", false, 205, 140);
+        Leu l6 = new Leu("Rex", 6, 195, "Savana", "Africa", "Carnivor", true, 8, "African", "Aurie", true, 195, 125);
+        Leu l7 = new Leu("Nero", 10, 230, "Savana", "Africa", "Carnivor", true, 10, "African", "Neagra", true, 230, 170);
+        Leu l8 = new Leu("Apollo", 4, 175, "Savana", "Africa", "Carnivor", false, 7, "Asiatic", "Scurta", false, 175, 100);
+        Leu l9 = new Leu("Zeus", 8, 215, "Savana", "Africa", "Carnivor", true, 9, "African", "Bogata", true, 215, 145);
+        Leu l10 = new Leu("Titan", 7, 210, "Savana", "Africa", "Carnivor", true, 9, "African", "Aurie", true, 210, 135);
+
+        Object[] lei = {
+                l1, l2, l3, l4, l5,
+                l6, l7, l8, l9, l10
+        };
+
+        System.out.println("\n LEI ");
+
+        for (Object leu : lei) {
+            System.out.println(leu);
+        }
     }
 }
