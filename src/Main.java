@@ -57,6 +57,55 @@ public class Main {
             System.out.println(pasare);
         }
 
+        // Tema 38 Caine si Pisica
+
+
+        Pisica pi1 = new Pisica("Miti", 2, 3.5, "Persana", "Alba", true, true, "Medie");
+        Pisica pi2 = new Pisica("Tom", 4, 5.2, "Albastru de Rusia", "Gri", false, true, "Mare");
+        Pisica pi3 = new Pisica("Luna", 1, 2.8, "Siameza", "Crem", true, true, "Mare");
+        Pisica pi4 = new Pisica("Mimi", 3, 4.1, "Europeana", "Neagra", false, false, "Medie");
+        Pisica pi5 = new Pisica("Bella", 5, 4.5, "Birmaneza", "Maro", true, true, "Mica");
+        Pisica pi6 = new Pisica("Leo", 2, 3.9, "Bengaleza", "Pestrita", false, false, "Mare");
+        Pisica pi7 = new Pisica("Nala", 6, 4.8, "Maine Coon", "Gri", true, true, "Medie");
+        Pisica pi8 = new Pisica("Max", 1, 2.5, "Sfinx", "Roz", false, true, "Mare");
+        Pisica pi9 = new Pisica("Kitty", 3, 3.7, "Ragdoll", "Alba", true, false, "Mica");
+        Pisica pi10 = new Pisica("Simba", 4, 5.0, "Europeana", "Portocalie", false, true, "Mare");
+
+        Caine ca1 = new Caine("Rex", 3, 15.5, "Ciobanesc German", true, "Mare", "Ridicat", true);
+        Caine ca2 = new Caine("Max", 2, 10.2, "Beagle", false, "Medie", "Ridicat", true);
+        Caine ca3 = new Caine("Azor", 5, 25.0, "Labrador", true, "Mare", "Mediu", true);
+        Caine ca4 = new Caine("Bob", 1, 5.5, "Bichon", false, "Mica", "Mediu", true);
+        Caine ca5 = new Caine("Rocky", 4, 30.0, "Rottweiler", true, "Mare", "Ridicat", false);
+        Caine ca6 = new Caine("Luna", 2, 8.0, "Pudel", true, "Mica", "Mediu", true);
+        Caine ca7 = new Caine("Bruno", 6, 28.5, "Husky", false, "Mare", "Ridicat", false);
+        Caine ca8 = new Caine("Toby", 3, 12.0, "Cocker Spaniel", true, "Medie", "Mediu", true);
+        Caine ca9 = new Caine("Jack", 7, 18.0, "Bulldog", false, "Medie", "Scazut", true);
+        Caine ca10 = new Caine("Lucky", 1, 4.5, "Chihuahua", false, "Mica", "Ridicat", true);
+
+
+        Object[] pisici = {
+                pi1, pi2, pi3, pi4, pi5,
+                pi6, pi7, pi8, pi9, pi10
+        };
+
+        Object[] caini = {
+                ca1, ca2, ca3, ca4, ca5,
+                ca6, ca7, ca8, ca9, ca10
+        };
+
+        System.out.println("\n========== PISICI ==========");
+
+        for (Object pisica : pisici) {
+            System.out.println(pisica);
+        }
+
+        System.out.println("\n========== CAINI ==========");
+
+        for (Object caine : caini) {
+            System.out.println(caine);
+        }
+
+
         // Tema 39: Vultur si Papagal
 
         Vultur v1 = new Vultur("Acvila", 8, 6, 2.2, true, "Curbat", "Maro", "Stanca",
@@ -165,5 +214,6 @@ public class Main {
           for (Object delfin : delfini) {
                 System.out.println(delfin);
           }
+
     }
 }
