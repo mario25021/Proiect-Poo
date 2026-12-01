@@ -57,6 +57,69 @@ public class Main {
             System.out.println(pasare);
         }
 
+        // Tema 39: Vultur si Papagal
+
+        Vultur v1 = new Vultur("Acvila", 8, 6, 2.2, true, "Curbat", "Maro", "Stanca",
+                "Acvila de munte", 3000, "Vanatoare prin picaj", 8.0, true);
+        Vultur v2 = new Vultur("Ragnar", 10, 7, 2.4, true, "Curbat", "Negru", "Stanca",
+                "Vultur negru", 2800, "Vanatoare", 7.5, true);
+        Vultur v3 = new Vultur("Sageata", 6, 5, 2.0, true, "Curbat", "Maro", "Munte",
+                "Acvila de stepa", 2500, "Vanatoare prin picaj", 8.5, true);
+        Vultur v4 = new Vultur("Ares", 9, 8, 2.5, true, "Curbat", "Maro inchis", "Stanca",
+                "Vultur plesuv", 3500, "Vanatoare", 9.0, true);
+        Vultur v5 = new Vultur("Fulg", 5, 4, 1.8, true, "Curbat", "Alb", "Munte",
+                "Acvila imperiala", 2200, "Vanatoare prin picaj", 7.0, true);
+        Vultur v6 = new Vultur("Thor", 11, 9, 2.6, true, "Curbat", "Maro", "Stanca",
+                "Vultur auriu", 3200, "Vanatoare", 9.2, true);
+        Vultur v7 = new Vultur("Nor", 7, 6, 2.1, true, "Curbat", "Gri", "Munte",
+                "Vultur sur", 2700, "Vanatoare prin picaj", 8.2, true);
+        Vultur v8 = new Vultur("Soare", 4, 3, 1.7, true, "Curbat", "Maro", "Stanca",
+                "Acvila de camp", 2000, "Vanatoare", 7.8, true);
+        Vultur v9 = new Vultur("Fulger", 12, 10, 2.8, true, "Curbat", "Negru", "Munte",
+                "Vultur regal", 3800, "Vanatoare prin picaj", 9.5, true);
+        Vultur v10 = new Vultur("Zbor", 6, 5, 1.9, true, "Curbat", "Maro", "Stanca",
+                "Acvila mica", 2300, "Vanatoare", 7.2, true);
+
+        Papagal pap1 = new Papagal("Kiki", 3, 1, 0.4, true, "Curbat", "Verde", "Scorbura",
+                "Papagal gri african", true, 100, "Gri", true);
+        Papagal pap2 = new Papagal("Rio", 5, 1.2, 0.5, true, "Curbat", "Albastru", "Copac",
+                "Ara albastra", true, 50, "Albastru", true);
+        Papagal pap3 = new Papagal("Coco", 2, 0.8, 0.3, true, "Curbat", "Verde", "Scorbura",
+                "Perus", true, 30, "Verde", true);
+        Papagal pap4 = new Papagal("Lola", 4, 1.1, 0.45, true, "Curbat", "Galben", "Copac",
+                "Nimfa", true, 40, "Galben", true);
+        Papagal pap5 = new Papagal("Paco", 6, 1.5, 0.6, true, "Curbat", "Rosu", "Scorbura",
+                "Ara rosie", true, 60, "Rosu", true);
+        Papagal pap6 = new Papagal("Mango", 3, 0.9, 0.35, true, "Curbat", "Verde", "Copac",
+                "Papagal amazonian", true, 70, "Verde", true);
+        Papagal pap7 = new Papagal("Kiwi", 1, 0.5, 0.25, true, "Curbat", "Albastru", "Scorbura",
+                "Perus australian", true, 20, "Albastru", true);
+        Papagal pap8 = new Papagal("Sunny", 7, 1.4, 0.55, true, "Curbat", "Galben", "Copac",
+                "Cacadu", true, 45, "Galben", true);
+        Papagal pap9 = new Papagal("Rico", 5, 1.3, 0.5, true, "Curbat", "Rosu", "Scorbura",
+                "Ara verde", true, 55, "Rosu", true);
+        Papagal pap10 = new Papagal("Pufi", 2, 0.7, 0.3, true, "Curbat", "Verde", "Copac",
+                "Papagal mic", true, 25, "Verde", true);
+
+        Object[] vulturi = {
+                v1, v2, v3, v4, v5,
+                v6, v7, v8, v9, v10
+        };
+
+        Object[] papagali = {
+                pap1, pap2, pap3, pap4, pap5,
+                pap6, pap7, pap8, pap9, pap10
+        };
+
+        System.out.println("\n========== VULTURI ==========");
+        for (Object vultur : vulturi) {
+            System.out.println(vultur);
+        }
+
+        System.out.println("\n========== PAPAGALI ==========");
+        for (Object papagal : papagali) {
+            System.out.println(papagal);
+        }
 
           //contributie Tema 40 (mamifer, cal , delfin)
           Cal c1 = new Cal("Fulger", 6, 480, "Scurta", true, true, "Ferma", 340, "Pur Sange Arab", 65.0, true, "Echitatie", 1.55);
