@@ -1,5 +1,9 @@
+import java.util.Scanner;
 
 public class Main {
+
+    static Scanner scanner= new Scanner(System.in);
+
     public static void main(String[] args) {
 
   Mamifer m1 = new Mamifer("Leu", 5, 190, "Scurta", true, true, "Savanna", 110);
@@ -58,7 +62,6 @@ public class Main {
         }
 
         // Tema 38 Caine si Pisica
-
 
         Pisica pi1 = new Pisica("Miti", 2, 3.5, "Persana", "Alba", true, true, "Medie");
         Pisica pi2 = new Pisica("Tom", 4, 5.2, "Albastru de Rusia", "Gri", false, true, "Mare");
@@ -214,6 +217,10 @@ public class Main {
           for (Object delfin : delfini) {
                 System.out.println(delfin);
           }
+        afiseazaCaiDupaConditii(cai);
+        afiseazaDelfiniDupaConditii(delfini);
+
+
 // TEMA 41 - ANIMAL SALBATIC, TIGRU SI LEU
 
         AnimalSalbatic a1 = new AnimalSalbatic("Lup", 5, 45, "Padure", "Europa", "Carnivor", true, 7);
@@ -282,4 +289,63 @@ public class Main {
             System.out.println(leu);
         }
     }
+
+
+    private static void afiseazaCaiDupaConditii(Object[] cai) {
+        System.out.print("\nIntrodu rasa cautata pentru Cal (ex. Lipitan, Pur Sange Arab): ");
+        String rasaCautata = scanner.nextLine().trim();
+
+        System.out.print("Introdu viteza maxima minima (ex. 55.0): ");
+        double vitezaMinima = Double.parseDouble(scanner.nextLine().trim().replace(',', '.'));
+
+        System.out.println("\n========== CAI CARE SATISFAC AMBELE CONDITII ==========");
+        int gasiti = 0;
+
+        for (Object obj : cai) {
+            if (obj instanceof Cal cal) {
+                boolean conditie1 = cal.getRasa() != null
+                        && cal.getRasa().equalsIgnoreCase(rasaCautata);
+                boolean conditie2 = cal.getVitezaMaxima() >= vitezaMinima;
+
+                if (conditie1 && conditie2) {
+                    System.out.println(cal);
+                    gasiti++;
+                }
+            }
+        }
+
+        if (gasiti == 0) {
+            System.out.println("Nu s-a gasit niciun cal care sa indeplineasca ambele conditii.");
+        }
+    }
+
+    private static void afiseazaDelfiniDupaConditii(Object[] delfini) {
+        System.out.print("\nIntrodu habitatul marin cautat pentru Delfin (ex. Ape costiere): ");
+        String habitatCautat = scanner.nextLine().trim();
+
+        System.out.print("Introdu durata minima de scufundare in minute (ex. 7): ");
+        int durataMinima = Integer.parseInt(scanner.nextLine().trim());
+
+        System.out.println("\n========== DELFINI CARE SATISFAC AMBELE CONDITII ==========");
+        int gasiti = 0;
+
+        for (Object obj : delfini) {
+            if (obj instanceof Delfin delfin) {
+                boolean conditie1 = delfin.getTipHabitatMarin() != null
+                        && delfin.getTipHabitatMarin().equalsIgnoreCase(habitatCautat);
+                boolean conditie2 = delfin.getDurataScufundareMinute() >= durataMinima;
+
+                if (conditie1 && conditie2) {
+                    System.out.println(delfin);
+                    gasiti++;
+                }
+            }
+        }
+
+        if (gasiti == 0) {
+            System.out.println("Nu s-a gasit niciun delfin care sa indeplineasca ambele conditii.");
+        }
+    }
+
+
 }
