@@ -175,6 +175,9 @@ public class Main {
             System.out.println(papagal);
         }
 
+        afiseazaVulturiDupaConditii(vulturi);
+        afiseazaPapagaliDupaConditii(papagali);
+
         //contributie Tema 40 (mamifer, cal , delfin)
         Cal c1 = new Cal("Fulger", 6, 480, "Scurta", true, true, "Ferma", 340, "Pur Sange Arab", 65.0, true, "Echitatie", 1.55);
         Cal c2 = new Cal("Balerina", 5, 430, "Scurta", true, true, "Herghelie", 338, "Lipitan", 52.0, true, "Dresaj", 1.60);
@@ -413,5 +416,61 @@ public class Main {
             System.out.println("Nu s-a gasit nicio pasare care sa indeplineasca ambele conditii.");
         }
     }
+//tema 29 16.12.2026
+    private static void afiseazaVulturiDupaConditii(Object[] vulturi) {
+        System.out.print("Introdu specia cautata: ");
+        String specieCautata = scanner.nextLine().trim();
+
+        System.out.print("Introdu altitudinea minima de zbor: ");
+        double altitudineMinima = Double.parseDouble(
+                scanner.nextLine().trim().replace(',', '.'));
+
+        int gasiti = 0;
+
+        for (Object obj : vulturi) {
+            if (obj instanceof Vultur vultur) {
+
+                boolean conditie1 = vultur.getSpecie().equalsIgnoreCase(specieCautata);
+                boolean conditie2 = vultur.getAltitudineMaximaZbor() >= altitudineMinima;
+
+                if (conditie1 && conditie2) {
+                    System.out.println(vultur);
+                    gasiti++;
+                }
+            }
+        }
+
+        if (gasiti == 0) {
+            System.out.println("Nu s-a gasit niciun vultur.");
+        }
+    }
+
+    private static void afiseazaPapagaliDupaConditii(Object[] papagali) {
+        System.out.print("Introdu culoarea principala cautata: ");
+        String culoareCautata = scanner.nextLine().trim();
+
+        System.out.print("Introdu vocabularul aproximativ minim: ");
+        int vocabularMinim = Integer.parseInt(scanner.nextLine().trim());
+
+        int gasiti = 0;
+
+        for (Object obj : papagali) {
+            if (obj instanceof Papagal papagal) {
+
+                boolean conditie1 = papagal.getCuloarePrincipala().equalsIgnoreCase(culoareCautata);
+                boolean conditie2 = papagal.getVocabularAproximativ() >= vocabularMinim;
+
+                if (conditie1 && conditie2) {
+                    System.out.println(papagal);
+                    gasiti++;
+                }
+            }
+        }
+
+        if (gasiti == 0) {
+            System.out.println("Nu s-a gasit niciun papagal.");
+        }
+    }
 
 }
+
