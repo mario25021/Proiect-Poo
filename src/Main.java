@@ -6,7 +6,7 @@ public class Main {
 
     public static void main(String[] args) {
 
-  Mamifer m1 = new Mamifer("Leu", 5, 190, "Scurta", true, true, "Savanna", 110);
+        Mamifer m1 = new Mamifer("Leu", 5, 190, "Scurta", true, true, "Savanna", 110);
         Mamifer m2 = new Mamifer("Elefant", 12, 4000, "Rara", true, true, "Africa", 660);
         Mamifer m3 = new Mamifer("Urs", 8, 250, "Deasa", true, true, "Padure", 220);
         Mamifer m4 = new Mamifer("Lup", 4, 45, "Deasa", true, true, "Padure", 63);
@@ -61,6 +61,9 @@ public class Main {
             System.out.println(pasare);
         }
 
+        afiseazaMamifereDupaConditii(mamifere);
+        afiseazaPasariDupaConditii(pasari);
+
         // Tema 38 Caine si Pisica
 
         Pisica pi1 = new Pisica("Miti", 2, 3.5, "Persana", "Alba", true, true, "Medie");
@@ -84,8 +87,7 @@ public class Main {
         Caine ca8 = new Caine("Toby", 3, 12.0, "Cocker Spaniel", true, "Medie", "Mediu", true);
         Caine ca9 = new Caine("Jack", 7, 18.0, "Bulldog", false, "Medie", "Scazut", true);
         Caine ca10 = new Caine("Lucky", 1, 4.5, "Chihuahua", false, "Mica", "Ridicat", true);
-
-
+        
         Object[] pisici = {
                 pi1, pi2, pi3, pi4, pi5,
                 pi6, pi7, pi8, pi9, pi10
@@ -173,50 +175,50 @@ public class Main {
             System.out.println(papagal);
         }
 
-          //contributie Tema 40 (mamifer, cal , delfin)
-          Cal c1 = new Cal("Fulger", 6, 480, "Scurta", true, true, "Ferma", 340, "Pur Sange Arab", 65.0, true, "Echitatie", 1.55);
-          Cal c2 = new Cal("Balerina", 5, 430, "Scurta", true, true, "Herghelie", 338, "Lipitan", 52.0, true, "Dresaj", 1.60);
-          Cal c3 = new Cal("Troian", 8, 520, "Scurta", true, true, "Pasune", 345, "Friesian", 48.0, true, "Atelaj", 1.68);
-          Cal c4 = new Cal("Spirit", 4, 410, "Deasa", true, true, "Campie", 336, "Mustang", 60.0, false, "Liber", 1.50);
-          Cal c5 = new Cal("Viforul", 7, 495, "Scurta", true, true, "Ferma", 342, "Quarter Horse", 70.0, true, "Alergari", 1.58);
-          Cal c6 = new Cal("Luna", 3, 390, "Moale", true, true, "Herghelie", 335, "Andaluz", 50.0, false, "Agrement", 1.56);
-          Cal c7 = new Cal("Atlas", 10, 600, "Scurta", true, true, "Ferma", 346, "Shire", 42.0, true, "Tractiune", 1.80);
-          Cal c8 = new Cal("Zefir", 5, 460, "Scurta", true, true, "Pasune", 339, "Trakehner", 58.0, true, "Sarituri", 1.65);
-          Cal c9 = new Cal("Noroc", 9, 470, "Scurta", true, true, "Ferma", 341, "Hanoverian", 56.0, true, "Dresaj", 1.67);
-          Cal c10 = new Cal("Cometa", 4, 425, "Scurta", true, true, "Herghelie", 337, "Akhal-Teke", 62.0, true, "Anduranta", 1.57);
+        //contributie Tema 40 (mamifer, cal , delfin)
+        Cal c1 = new Cal("Fulger", 6, 480, "Scurta", true, true, "Ferma", 340, "Pur Sange Arab", 65.0, true, "Echitatie", 1.55);
+        Cal c2 = new Cal("Balerina", 5, 430, "Scurta", true, true, "Herghelie", 338, "Lipitan", 52.0, true, "Dresaj", 1.60);
+        Cal c3 = new Cal("Troian", 8, 520, "Scurta", true, true, "Pasune", 345, "Friesian", 48.0, true, "Atelaj", 1.68);
+        Cal c4 = new Cal("Spirit", 4, 410, "Deasa", true, true, "Campie", 336, "Mustang", 60.0, false, "Liber", 1.50);
+        Cal c5 = new Cal("Viforul", 7, 495, "Scurta", true, true, "Ferma", 342, "Quarter Horse", 70.0, true, "Alergari", 1.58);
+        Cal c6 = new Cal("Luna", 3, 390, "Moale", true, true, "Herghelie", 335, "Andaluz", 50.0, false, "Agrement", 1.56);
+        Cal c7 = new Cal("Atlas", 10, 600, "Scurta", true, true, "Ferma", 346, "Shire", 42.0, true, "Tractiune", 1.80);
+        Cal c8 = new Cal("Zefir", 5, 460, "Scurta", true, true, "Pasune", 339, "Trakehner", 58.0, true, "Sarituri", 1.65);
+        Cal c9 = new Cal("Noroc", 9, 470, "Scurta", true, true, "Ferma", 341, "Hanoverian", 56.0, true, "Dresaj", 1.67);
+        Cal c10 = new Cal("Cometa", 4, 425, "Scurta", true, true, "Herghelie", 337, "Akhal-Teke", 62.0, true, "Anduranta", 1.57);
 
-          Delfin d1 = new Delfin("Flipper", 7, 175, "Fara blana", true, true, "Ocean", 365, "Delfin cu bot gros", 35.0, 8, "Ape costiere", true);
-          Delfin d2 = new Delfin("Aurelia", 5, 140, "Fara blana", true, true, "Ocean", 350, "Delfin comun", 40.0, 6, "Largul marii", true);
-          Delfin d3 = new Delfin("Nautilus", 11, 210, "Fara blana", true, true, "Ocean", 370, "Delfin cu bot gros", 32.0, 10, "Golfuri si estuare", true);
-          Delfin d4 = new Delfin("Sirena", 4, 120, "Fara blana", true, true, "Ocean", 345, "Delfin patat", 38.0, 5, "Ape tropicale", true);
-          Delfin d5 = new Delfin("Orion", 8, 190, "Fara blana", true, true, "Ocean", 360, "Delfin spinner", 36.0, 7, "Ape calde", true);
-          Delfin d6 = new Delfin("Coral", 6, 155, "Fara blana", true, true, "Ocean", 355, "Delfin comun", 39.0, 7, "Largul marii", true);
-          Delfin d7 = new Delfin("Poseidon", 12, 230, "Fara blana", true, true, "Ocean", 375, "Delfin cu bot gros", 30.0, 12, "Ape costiere", true);
-          Delfin d8 = new Delfin("Perla", 3, 110, "Fara blana", true, true, "Ocean", 340, "Delfin Hector", 25.0, 4, "Ape putin adanci", true);
-          Delfin d9 = new Delfin("Triton", 9, 200, "Fara blana", true, true, "Ocean", 368, "Delfin cu dinti ascutiti", 34.0, 9, "Ape adanci", true);
-          Delfin d10 = new Delfin("Marea", 5, 150, "Fara blana", true, true, "Ocean", 352, "Delfin patat", 37.0, 6, "Ape tropicale", true);
+        Delfin d1 = new Delfin("Flipper", 7, 175, "Fara blana", true, true, "Ocean", 365, "Delfin cu bot gros", 35.0, 8, "Ape costiere", true);
+        Delfin d2 = new Delfin("Aurelia", 5, 140, "Fara blana", true, true, "Ocean", 350, "Delfin comun", 40.0, 6, "Largul marii", true);
+        Delfin d3 = new Delfin("Nautilus", 11, 210, "Fara blana", true, true, "Ocean", 370, "Delfin cu bot gros", 32.0, 10, "Golfuri si estuare", true);
+        Delfin d4 = new Delfin("Sirena", 4, 120, "Fara blana", true, true, "Ocean", 345, "Delfin patat", 38.0, 5, "Ape tropicale", true);
+        Delfin d5 = new Delfin("Orion", 8, 190, "Fara blana", true, true, "Ocean", 360, "Delfin spinner", 36.0, 7, "Ape calde", true);
+        Delfin d6 = new Delfin("Coral", 6, 155, "Fara blana", true, true, "Ocean", 355, "Delfin comun", 39.0, 7, "Largul marii", true);
+        Delfin d7 = new Delfin("Poseidon", 12, 230, "Fara blana", true, true, "Ocean", 375, "Delfin cu bot gros", 30.0, 12, "Ape costiere", true);
+        Delfin d8 = new Delfin("Perla", 3, 110, "Fara blana", true, true, "Ocean", 340, "Delfin Hector", 25.0, 4, "Ape putin adanci", true);
+        Delfin d9 = new Delfin("Triton", 9, 200, "Fara blana", true, true, "Ocean", 368, "Delfin cu dinti ascutiti", 34.0, 9, "Ape adanci", true);
+        Delfin d10 = new Delfin("Marea", 5, 150, "Fara blana", true, true, "Ocean", 352, "Delfin patat", 37.0, 6, "Ape tropicale", true);
 
-          Object[] cai = {
-                  c1, c2, c3, c4, c5,
-                  c6, c7, c8, c9, c10
-          };
+        Object[] cai = {
+                c1, c2, c3, c4, c5,
+                c6, c7, c8, c9, c10
+        };
 
-          Object[] delfini = {
-                  d1, d2, d3, d4, d5,
-                  d6, d7, d8, d9, d10
-          };
+        Object[] delfini = {
+                d1, d2, d3, d4, d5,
+                d6, d7, d8, d9, d10
+        };
 
-          System.out.println("\n========== CAI ==========");
+        System.out.println("\n========== CAI ==========");
 
-          for (Object cal : cai) {
-                System.out.println(cal);
-          }
+        for (Object cal : cai) {
+            System.out.println(cal);
+        }
 
-          System.out.println("\n========== DELFINI ==========");
+        System.out.println("\n========== DELFINI ==========");
 
-          for (Object delfin : delfini) {
-                System.out.println(delfin);
-          }
+        for (Object delfin : delfini) {
+            System.out.println(delfin);
+        }
         afiseazaCaiDupaConditii(cai);
         afiseazaDelfiniDupaConditii(delfini);
 
@@ -347,5 +349,69 @@ public class Main {
         }
     }
 
+    private static void afiseazaMamifereDupaConditii(Object[] mamifere) {
+        System.out.print("\nIntrodu habitatul cautat pentru Mamifer: ");
+        String habitatCautat = scanner.nextLine().trim();
+
+        System.out.print("Introdu greutatea minima (kg): ");
+        double greutateMinima = Double.parseDouble(
+                scanner.nextLine().trim().replace(',', '.')
+        );
+
+        System.out.println("\n========== MAMIFERE CARE SATISFAC AMBELE CONDITII ==========");
+        int gasite = 0;
+
+        for (Object obj : mamifere) {
+            if (obj instanceof Mamifer mamifer) {
+                boolean conditie1 = mamifer.getHabitat() != null
+                        && mamifer.getHabitat().equalsIgnoreCase(habitatCautat);
+                boolean conditie2 = mamifer.getGreutate() >= greutateMinima;
+
+                if (conditie1 && conditie2) {
+                    System.out.println(mamifer);
+                    gasite++;
+                }
+            }
+        }
+
+        if (gasite == 0) {
+            System.out.println("Nu s-a gasit niciun mamifer care sa indeplineasca ambele conditii.");
+        }
+    }
+
+    private static void afiseazaPasariDupaConditii(Object[] pasari) {
+        System.out.print("\nPoate zbura pasarea? (da/nu): ");
+        String raspunsZbor = scanner.nextLine().trim();
+
+        while (!raspunsZbor.equalsIgnoreCase("da") && !raspunsZbor.equalsIgnoreCase("nu")) {
+            System.out.print("Introdu doar 'da' sau 'nu': ");
+            raspunsZbor = scanner.nextLine().trim();
+        }
+        boolean poateZburaCautat = raspunsZbor.equalsIgnoreCase("da");
+
+        System.out.print("Introdu anvergura minima a aripilor (metri): ");
+        double anverguraMinima = Double.parseDouble(
+                scanner.nextLine().trim().replace(',', '.')
+        );
+
+        System.out.println("\n========== PASARI CARE SATISFAC AMBELE CONDITII ==========");
+        int gasite = 0;
+
+        for (Object obj : pasari) {
+            if (obj instanceof Pasare pasare) {
+                boolean conditie1 = pasare.isPoateZbura() == poateZburaCautat;
+                boolean conditie2 = pasare.getAnverguraAripi() >= anverguraMinima;
+
+                if (conditie1 && conditie2) {
+                    System.out.println(pasare);
+                    gasite++;
+                }
+            }
+        }
+
+        if (gasite == 0) {
+            System.out.println("Nu s-a gasit nicio pasare care sa indeplineasca ambele conditii.");
+        }
+    }
 
 }
