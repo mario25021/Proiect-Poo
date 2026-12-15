@@ -295,6 +295,8 @@ public class Main {
         for (Object leu : lei) {
             System.out.println(leu);
         }
+        afiseazaTigriDupaConditii(tigri);
+        afiseazaLeiDupaConditii(lei);
     }
 
     //40
@@ -543,5 +545,77 @@ public class Main {
             System.out.println("Nu exista caini care sa indeplineasca ambele conditii.");
         }
     }
+
+    //41
+    private static void afiseazaTigriDupaConditii(Object[] tigri) {
+
+        System.out.print("\nIntrodu subspecia cautata: ");
+        String subspecieCautata = scanner.nextLine().trim();
+
+        System.out.print("Introdu viteza minima: ");
+        double vitezaMinima = Double.parseDouble(
+                scanner.nextLine().trim().replace(',', '.')
+        );
+
+        System.out.println("\n===== TIGRI CARE INDEPLINESC CONDITIILE =====");
+
+        int gasiti = 0;
+
+        for (Object obj : tigri) {
+
+            if (obj instanceof Tigru tigru) {
+
+                boolean conditie1 = tigru.getSubspecie() != null
+                        && tigru.getSubspecie().equalsIgnoreCase(subspecieCautata);
+
+                boolean conditie2 = tigru.getVitezaMaxima() >= vitezaMinima;
+
+                if (conditie1 && conditie2) {
+                    System.out.println(tigru);
+                    gasiti++;
+                }
+            }
+        }
+
+        if (gasiti == 0) {
+            System.out.println("Nu exista tigri care sa indeplineasca ambele conditii.");
+        }
+    }
+
+    private static void afiseazaLeiDupaConditii(Object[] lei) {
+
+        System.out.print("\nIntrodu subspecia cautata: ");
+        String subspecieCautata = scanner.nextLine().trim();
+
+        System.out.print("Introdu dimensiunea minima a teritoriului (km2): ");
+        double teritoriuMinim = Double.parseDouble(
+                scanner.nextLine().trim().replace(',', '.')
+        );
+
+        System.out.println("\n===== LEI CARE INDEPLINESC CONDITIILE =====");
+
+        int gasiti = 0;
+
+        for (Object obj : lei) {
+
+            if (obj instanceof Leu leu) {
+
+                boolean conditie1 = leu.getSubspecie() != null
+                        && leu.getSubspecie().equalsIgnoreCase(subspecieCautata);
+
+                boolean conditie2 = leu.getMarimeTeritoriuKm2() >= teritoriuMinim;
+
+                if (conditie1 && conditie2) {
+                    System.out.println(leu);
+                    gasiti++;
+                }
+            }
+        }
+
+        if (gasiti == 0) {
+            System.out.println("Nu exista lei care sa indeplineasca ambele conditii.");
+        }
+    }
+
 
 }
