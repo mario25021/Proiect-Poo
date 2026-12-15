@@ -61,8 +61,8 @@ public class Main {
             System.out.println(pasare);
         }
 
-        //afiseazaMamifereDupaConditii(mamifere);
-        //afiseazaPasariDupaConditii(pasari);
+        afiseazaMamifereDupaConditii(mamifere);
+        afiseazaPasariDupaConditii(pasari);
 
         // Tema 38 Caine si Pisica
 
@@ -87,7 +87,7 @@ public class Main {
         Caine ca8 = new Caine("Toby", 3, 12.0, "Cocker Spaniel", true, "Medie", "Mediu", true);
         Caine ca9 = new Caine("Jack", 7, 18.0, "Bulldog", false, "Medie", "Scazut", true);
         Caine ca10 = new Caine("Lucky", 1, 4.5, "Chihuahua", false, "Mica", "Ridicat", true);
-        
+
         Object[] pisici = {
                 pi1, pi2, pi3, pi4, pi5,
                 pi6, pi7, pi8, pi9, pi10
@@ -109,9 +109,9 @@ public class Main {
         for (Object caine : caini) {
             System.out.println(caine);
         }
-
         afiseazaPisiciDupaConditii(pisici);
         afiseazaCainiDupaConditii(caini);
+
 
         // Tema 39: Vultur si Papagal
 
@@ -176,6 +176,9 @@ public class Main {
         for (Object papagal : papagali) {
             System.out.println(papagal);
         }
+
+        afiseazaVulturiDupaConditii(vulturi);
+        afiseazaPapagaliDupaConditii(papagali);
 
         //contributie Tema 40 (mamifer, cal , delfin)
         Cal c1 = new Cal("Fulger", 6, 480, "Scurta", true, true, "Ferma", 340, "Pur Sange Arab", 65.0, true, "Echitatie", 1.55);
@@ -352,7 +355,6 @@ public class Main {
     }
 
     //37
-
     private static void afiseazaMamifereDupaConditii(Object[] mamifere) {
         System.out.print("\nIntrodu habitatul cautat pentru Mamifer: ");
         String habitatCautat = scanner.nextLine().trim();
@@ -418,8 +420,63 @@ public class Main {
         }
     }
 
-    //38
+    //tema 39 16.12.2026
+    private static void afiseazaVulturiDupaConditii(Object[] vulturi) {
+        System.out.print("Introdu specia cautata: ");
+        String specieCautata = scanner.nextLine().trim();
 
+        System.out.print("Introdu altitudinea minima de zbor: ");
+        double altitudineMinima = Double.parseDouble(
+                scanner.nextLine().trim().replace(',', '.'));
+
+        int gasiti = 0;
+
+        for (Object obj : vulturi) {
+            if (obj instanceof Vultur vultur) {
+
+                boolean conditie1 = vultur.getSpecie().equalsIgnoreCase(specieCautata);
+                boolean conditie2 = vultur.getAltitudineMaximaZbor() >= altitudineMinima;
+
+                if (conditie1 && conditie2) {
+                    System.out.println(vultur);
+                    gasiti++;
+                }
+            }
+        }
+
+        if (gasiti == 0) {
+            System.out.println("Nu s-a gasit niciun vultur.");
+        }
+    }
+
+    private static void afiseazaPapagaliDupaConditii(Object[] papagali) {
+        System.out.print("Introdu culoarea principala cautata: ");
+        String culoareCautata = scanner.nextLine().trim();
+
+        System.out.print("Introdu vocabularul aproximativ minim: ");
+        int vocabularMinim = Integer.parseInt(scanner.nextLine().trim());
+
+        int gasiti = 0;
+
+        for (Object obj : papagali) {
+            if (obj instanceof Papagal papagal) {
+
+                boolean conditie1 = papagal.getCuloarePrincipala().equalsIgnoreCase(culoareCautata);
+                boolean conditie2 = papagal.getVocabularAproximativ() >= vocabularMinim;
+
+                if (conditie1 && conditie2) {
+                    System.out.println(papagal);
+                    gasiti++;
+                }
+            }
+        }
+
+        if (gasiti == 0) {
+            System.out.println("Nu s-a gasit niciun papagal.");
+        }
+    }
+
+    //38
     private static void afiseazaPisiciDupaConditii(Object[] pisici) {
 
         System.out.print("Introdu culoarea cautata: ");
@@ -452,7 +509,6 @@ public class Main {
             System.out.println("Nu exista pisici care sa indeplineasca ambele conditii.");
         }
     }
-
     private static void afiseazaCainiDupaConditii(Object[] caini) {
 
         System.out.print("Introdu rasa cautata: ");
@@ -488,4 +544,4 @@ public class Main {
         }
     }
 
-    }
+}
