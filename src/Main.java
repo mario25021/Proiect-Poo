@@ -61,8 +61,8 @@ public class Main {
             System.out.println(pasare);
         }
 
-        afiseazaMamifereDupaConditii(mamifere);
-        afiseazaPasariDupaConditii(pasari);
+        //afiseazaMamifereDupaConditii(mamifere);
+        //afiseazaPasariDupaConditii(pasari);
 
         // Tema 38 Caine si Pisica
 
@@ -110,6 +110,8 @@ public class Main {
             System.out.println(caine);
         }
 
+        afiseazaPisiciDupaConditii(pisici);
+        afiseazaCainiDupaConditii(caini);
 
         // Tema 39: Vultur si Papagal
 
@@ -292,7 +294,7 @@ public class Main {
         }
     }
 
-
+    //40
     private static void afiseazaCaiDupaConditii(Object[] cai) {
         System.out.print("\nIntrodu rasa cautata pentru Cal (ex. Lipitan, Pur Sange Arab): ");
         String rasaCautata = scanner.nextLine().trim();
@@ -348,6 +350,8 @@ public class Main {
             System.out.println("Nu s-a gasit niciun delfin care sa indeplineasca ambele conditii.");
         }
     }
+
+    //37
 
     private static void afiseazaMamifereDupaConditii(Object[] mamifere) {
         System.out.print("\nIntrodu habitatul cautat pentru Mamifer: ");
@@ -414,4 +418,74 @@ public class Main {
         }
     }
 
-}
+    //38
+
+    private static void afiseazaPisiciDupaConditii(Object[] pisici) {
+
+        System.out.print("Introdu culoarea cautata: ");
+        String culoareCautata = scanner.nextLine().trim();
+
+        System.out.print("Introdu varsta minima: ");
+        int varstaMinima = Integer.parseInt(scanner.nextLine().trim());
+
+        System.out.println("\n===== PISICI CARE INDEPLINESC CONDITIILE =====");
+
+        int gasite = 0;
+
+        for (Object obj : pisici) {
+
+            if (obj instanceof Pisica pisica) {
+
+                boolean conditie1 = pisica.getCuloare() != null
+                        && pisica.getCuloare().equalsIgnoreCase(culoareCautata);
+
+                boolean conditie2 = pisica.getVarsta() >= varstaMinima;
+
+                if (conditie1 && conditie2) {
+                    System.out.println(pisica);
+                    gasite++;
+                }
+            }
+        }
+
+        if (gasite == 0) {
+            System.out.println("Nu exista pisici care sa indeplineasca ambele conditii.");
+        }
+    }
+
+    private static void afiseazaCainiDupaConditii(Object[] caini) {
+
+        System.out.print("Introdu rasa cautata: ");
+        String rasaCautata = scanner.nextLine().trim();
+
+        System.out.print("Introdu greutatea minima (kg): ");
+        double greutateMinima = Double.parseDouble(
+                scanner.nextLine().trim().replace(',', '.')
+        );
+
+        System.out.println("\n===== CAINI CARE INDEPLINESC CONDITIILE =====");
+
+        int gasiti = 0;
+
+        for (Object obj : caini) {
+
+            if (obj instanceof Caine caine) {
+
+                boolean conditie1 = caine.getRasa() != null
+                        && caine.getRasa().equalsIgnoreCase(rasaCautata);
+
+                boolean conditie2 = caine.getGreutate() >= greutateMinima;
+
+                if (conditie1 && conditie2) {
+                    System.out.println(caine);
+                    gasiti++;
+                }
+            }
+        }
+
+        if (gasiti == 0) {
+            System.out.println("Nu exista caini care sa indeplineasca ambele conditii.");
+        }
+    }
+
+    }
